@@ -15,6 +15,8 @@ if os.environ.get("LANGCHAIN_API_KEY"):
 from deep_agents.agent import build_agent
 
 
+import utils.transport
+import utils.session
 def open_task():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     task_json_path = os.path.join(current_dir, "task.json")
